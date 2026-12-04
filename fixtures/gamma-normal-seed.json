@@ -1,0 +1,11 @@
+{
+  "id": "gamma-normal",
+  "mode": "step",
+  "kind": "rail_wheel",
+  "rule_version": 1,
+  "w": 4,
+  "r": 4,
+  "E": 0,
+  "Tm": 20,
+  "Td": 30
+}

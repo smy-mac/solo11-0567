@@ -1,0 +1,10 @@
+{
+  "key": "work",
+  "op": "work",
+  "expected_version": 0,
+  "expected_tick": 0,
+  "w": 4,
+  "T": 4,
+  "B": 4,
+  "cool": false
+}

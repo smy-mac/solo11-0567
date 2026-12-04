@@ -1,0 +1,13 @@
+{
+  "key": "work",
+  "op": "work",
+  "expected_version": 0,
+  "expected_tick": 0,
+  "T": 4,
+  "B": 0,
+  "A": 4,
+  "N": 8,
+  "S": 2,
+  "cool": true,
+  "load_source": "rig"
+}

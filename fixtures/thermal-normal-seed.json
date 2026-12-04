@@ -1,0 +1,8 @@
+{
+  "id": "thermal-normal",
+  "mode": "thermal",
+  "kind": "rail_wheel",
+  "rule_version": 1,
+  "Tm": 20,
+  "Td": 30
+}

@@ -1,0 +1,10 @@
+{
+  "key": "work",
+  "op": "work",
+  "expected_version": 0,
+  "expected_tick": 0,
+  "v": 8,
+  "z": 2,
+  "N": 8,
+  "load_source": "rig"
+}

@@ -1,0 +1,8 @@
+{
+  "id": "contact-normal",
+  "mode": "contact",
+  "kind": "rail_wheel",
+  "rule_version": 1,
+  "w": 4,
+  "r": 4
+}
